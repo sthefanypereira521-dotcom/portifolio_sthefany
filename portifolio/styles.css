@@ -44,7 +44,7 @@ h1 span { color: var(--vinho-claro); }
 .rolar-link:hover { color: var(--texto); }
 .hero-visual { position: relative; justify-self: center; width: min(320px, 75%); }
 .foto-moldura { width: 100%; aspect-ratio: 1; padding: .65rem; overflow: hidden; border: 1px solid var(--linha); border-radius: 50%; background: var(--superficie); }
-.foto-perfil { display: block; width: 100%; height: 100%; border: 2px solid var(--fundo); border-radius: 50%; object-fit: cover; clip-path: circle(50%); }
+.foto-perfil { display: block; width: 100%; height: 100%; border: 2px solid var(--fundo); border-radius: 50%; object-fit: cover; object-position: center top; clip-path: circle(50%); }
 .hero-nota { position: absolute; right: -1.5rem; bottom: 1.2rem; display: flex; align-items: center; gap: .55rem; padding: .65rem .8rem; border: 1px solid var(--linha); border-radius: 6px; background: var(--superficie-clara); font-size: .77rem; font-weight: 600; }
 .status-ponto { width: 8px; height: 8px; border-radius: 50%; background: var(--vinho-claro); }
 .minha-stack { grid-column: 1 / -1; display: grid; grid-template-columns: 210px 1fr; align-items: center; gap: 1.5rem; margin-top: 3.6rem; padding-top: 1.5rem; border-top: 1px solid var(--linha); }
