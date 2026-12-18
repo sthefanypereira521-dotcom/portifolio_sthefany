@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#341b5a">
+    <meta name="theme-color" content="#171518">
     <meta name="description" content="Portfólio de Sthefany Pereira, desenvolvedora back-end com foco em Python e APIs REST.">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -12,13 +12,15 @@
 </head>
 
 <body>
-    <div class="particulas" aria-hidden="true"></div>
-
     <nav class="navegacao" aria-label="Navegação principal">
         <a class="marca" href="#inicio" aria-label="Sthefany Pereira, início">SP<span>.</span></a>
-        <ul class="menu">
+        <button class="menu-alternar" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="menu" id="menu-principal">
             <li><a href="#inicio" class="menu-link" aria-current="page">Início</a></li>
             <li><a href="#sobre" class="menu-link">Sobre</a></li>
+            <li><a href="#habilidades" class="menu-link">Habilidades</a></li>
             <li><a href="#projetos" class="menu-link">Projetos</a></li>
             <li><a href="#contatos" class="menu-link">Contato</a></li>
         </ul>
@@ -29,7 +31,7 @@
             <div class="hero-conteudo">
                 <p class="eyebrow">Desenvolvimento de software · Brasil</p>
                 <h1 id="titulo-principal">Sthefany <span>Pereira</span></h1>
-                <p class="cabecalho-sub-titulo">Desenvolvedora Back-end</p>
+                <p class="cabecalho-sub-titulo">Desenvolvedora Backend Python</p>
                 <p class="hero-resumo">Construo APIs e soluções back-end com Python, com atenção à organização, segurança e qualidade do código.</p>
                 <div class="links-sociais">
                     <a href="https://github.com/sthefanypereira521-dotcom" target="_blank" rel="noopener noreferrer" class="link-social">
@@ -43,7 +45,7 @@
             </div>
             <div class="hero-visual">
                 <div class="foto-moldura">
-                    <img src="./img/avatar.png" alt="Sthefany Pereira" class="foto-perfil" width="320" height="320">
+                    <img src="./img/image.jpeg" alt="Sthefany Pereira" class="foto-perfil" width="320" height="320">
                 </div>
                 <div class="hero-nota"><span class="status-ponto" aria-hidden="true"></span> Python · APIs REST · SQL</div>
             </div>
@@ -52,9 +54,8 @@
                 <div class="stack-lista" aria-label="Tecnologias">
                     <div class="stack-item"><i class="fa-brands fa-python" aria-hidden="true"></i><span>Python</span></div>
                     <div class="stack-item"><i class="fa-solid fa-bolt" aria-hidden="true"></i><span>FastAPI</span></div>
-                    <div class="stack-item"><i class="fa-solid fa-database" aria-hidden="true"></i><span>SQL</span></div>
-                    <div class="stack-item"><i class="fa-brands fa-git-alt" aria-hidden="true"></i><span>Git</span></div>
-                    <div class="stack-item"><i class="fa-solid fa-table" aria-hidden="true"></i><span>PostgreSQL</span></div>
+                    <div class="stack-item"><i class="fa-solid fa-database" aria-hidden="true"></i><span>PostgreSQL</span></div>
+                    <div class="stack-item"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span></div>
                     <div class="stack-item"><i class="fa-brands fa-docker" aria-hidden="true"></i><span>Docker</span></div>
                 </div>
             </div>
@@ -68,8 +69,20 @@
             </div>
         </section>
 
+        <section id="habilidades" class="habilidades secao" aria-labelledby="habilidades-titulo">
+            <div class="secao-intro"><p class="eyebrow">02 / Habilidades</p><h2 id="habilidades-titulo" class="titulo-secao">Ferramentas e conhecimentos</h2><p class="secao-descricao">Tecnologias que uso nos estudos e projetos, organizadas por área.</p></div>
+            <div class="habilidades-grade">
+                <article class="habilidade-grupo habilidade-destaque"><h3>Stack principal</h3><div class="badges"><span class="badge">Python</span><span class="badge">FastAPI</span><span class="badge">PostgreSQL</span><span class="badge">GitHub</span><span class="badge">Docker</span></div></article>
+                <article class="habilidade-grupo"><h3>Linguagens e web</h3><div class="badges"><span class="badge">Python</span><span class="badge badge-basico">JavaScript <small>básico</small></span><span class="badge badge-basico">HTML <small>básico</small></span><span class="badge badge-basico">CSS <small>básico</small></span></div></article>
+                <article class="habilidade-grupo"><h3>Backend e dados</h3><div class="badges"><span class="badge">FastAPI</span><span class="badge">PostgreSQL</span><span class="badge">SQLite</span></div></article>
+                <article class="habilidade-grupo"><h3>Testes</h3><div class="badges"><span class="badge">pytest</span><span class="badge">Testes unitários</span><span class="badge">Testes de integração</span><span class="badge">Mocks</span></div></article>
+                <article class="habilidade-grupo"><h3>Ferramentas</h3><div class="badges"><span class="badge">GitHub</span><span class="badge">Docker</span><span class="badge">Insomnia</span><span class="badge">VS Code</span></div></article>
+                <article class="habilidade-grupo"><h3>Conceitos estudados</h3><div class="badges"><span class="badge">Princípios SOLID</span><span class="badge">Paginação</span><span class="badge">Rate limiting</span><span class="badge">Estruturas de dados</span></div><p class="em-estudo">Em estudo: Design Patterns e MVC.</p></article>
+            </div>
+        </section>
+
         <section id="projetos" class="projetos secao" aria-labelledby="projetos-titulo">
-            <div class="secao-intro"><p class="eyebrow">02 / Projetos</p><h2 id="projetos-titulo" class="titulo-secao">Trabalhos em destaque</h2><p class="secao-descricao">Projetos práticos para aplicar conceitos de APIs, autenticação e regras de negócio.</p></div>
+            <div class="secao-intro"><p class="eyebrow">03 / Projetos</p><h2 id="projetos-titulo" class="titulo-secao">Trabalhos em destaque</h2><p class="secao-descricao">Projetos práticos para aplicar conceitos de APIs, autenticação e regras de negócio.</p></div>
             <div class="projetos-caixa">
                 <article class="projetos-card">
                     <a class="projeto-imagem-link" href="https://github.com/sthefanypereira521-dotcom/mini_sistema_pizzaria" target="_blank" rel="noopener noreferrer" aria-label="Abrir repositório do sistema de pizzaria">
@@ -77,6 +90,7 @@
                     </a>
                     <div class="projeto-conteudo"><p class="projeto-numero">Projeto 01 <span>API REST</span></p><h3 class="info-projeto">Sistema de pizzaria</h3>
                     <p class="paragrafo-projetos">API para cadastro de usuários e gerenciamento de pedidos: criação, cancelamento e finalização, além de adicionar e remover itens.</p>
+                    <div class="badges projeto-badges" aria-label="Recursos do projeto"><span class="badge">API REST</span><span class="badge">Autenticação por token</span><span class="badge">Gestão de pedidos</span></div>
                     <a class="projeto-link" href="https://github.com/sthefanypereira521-dotcom/mini_sistema_pizzaria" target="_blank" rel="noopener noreferrer">Ver no GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
                 </article>
                 <article class="projetos-card">
@@ -85,13 +99,25 @@
                     </a>
                     <div class="projeto-conteudo"><p class="projeto-numero">Projeto 02 <span>BACK-END</span></p><h3 class="info-projeto">Sistema bancário</h3>
                     <p class="paragrafo-projetos">Cadastro e gerenciamento de clientes, autenticação JWT, depósitos e saques com validação de saldo e extrato de transações.</p>
+                    <div class="badges projeto-badges" aria-label="Tecnologias do projeto"><span class="badge">Python</span><span class="badge">FastAPI</span><span class="badge">SQLite</span><span class="badge">JWT</span><span class="badge">React</span><span class="badge">TypeScript</span><span class="badge">Vite</span></div>
                     <a class="projeto-link" href="https://github.com/sthefanypereira521-dotcom/sistema_bancario" target="_blank" rel="noopener noreferrer">Ver no GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+                </article>
+                <article class="projetos-card projeto-sem-imagem">
+                    <div class="projeto-conteudo"><p class="projeto-numero">Projeto 03 <span>EM DESENVOLVIMENTO</span></p><h3 class="info-projeto">Princípios SOLID</h3>
+                    <p class="paragrafo-projetos">Repositório de estudos sobre os princípios SOLID. Dois conceitos já foram adicionados; o conteúdo continua em construção.</p>
+                    <div class="badges projeto-badges" aria-label="Assunto do projeto"><span class="badge">SOLID</span><span class="badge">Boas práticas</span></div>
+                    <a class="projeto-link" href="https://github.com/sthefanypereira521-dotcom/s-o-l-i-d" target="_blank" rel="noopener noreferrer">Ver no GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
                 </article>
             </div>
         </section>
 
+        <section class="praticas secao" aria-labelledby="praticas-titulo">
+            <div class="praticas-conteudo"><p class="eyebrow">04 / Qualidade</p><h2 id="praticas-titulo" class="titulo-secao">Boas práticas no desenvolvimento</h2><p class="secao-descricao">Estudo organização de código, separação de responsabilidades, princípios SOLID e testes automatizados. Também aplico validações e tratamento de erros nos projetos conforme cada necessidade.</p></div>
+            <ul class="praticas-lista"><li>Organização e manutenção do código</li><li>Testes unitários, de integração e mocks</li><li>Validação e tratamento de erros</li><li>Paginação e limitação de requisições</li></ul>
+        </section>
+
         <section id="contatos" class="contatos secao" aria-labelledby="contatos-titulo">
-            <div class="contato-intro"><p class="eyebrow">03 / Contato</p><h2 id="contatos-titulo" class="titulo-secao">Vamos conversar?</h2><p class="secao-descricao">Envie uma mensagem. Ela será preparada para você no WhatsApp.</p></div>
+            <div class="contato-intro"><p class="eyebrow">05 / Contato</p><h2 id="contatos-titulo" class="titulo-secao">Vamos conversar?</h2><p class="secao-descricao">Envie uma mensagem. Ela será preparada para você no WhatsApp.</p></div>
             <form class="formulario-contato" id="formulario">
                 <div class="grupo-form"><label for="nome">Seu nome</label><input type="text" placeholder="Como posso te chamar?" class="campo-form" id="nome" name="nome" autocomplete="name" required></div>
                 <div class="grupo-form"><label for="mensagem">Mensagem</label><textarea class="campo-form" placeholder="Escreva sua mensagem" id="mensagem" name="mensagem" rows="5" required></textarea></div>
@@ -106,6 +132,21 @@
     <script>
         const formulario = document.getElementById('formulario');
         const feedback = document.getElementById('form-feedback');
+        const menu = document.getElementById('menu-principal');
+        const alternarMenu = document.querySelector('.menu-alternar');
+        alternarMenu.addEventListener('click', () => {
+            const aberto = alternarMenu.getAttribute('aria-expanded') === 'true';
+            alternarMenu.setAttribute('aria-expanded', String(!aberto));
+            alternarMenu.setAttribute('aria-label', aberto ? 'Abrir menu' : 'Fechar menu');
+            menu.classList.toggle('menu-aberto', !aberto);
+        });
+        menu.addEventListener('click', (event) => {
+            if (event.target.closest('a')) {
+                menu.classList.remove('menu-aberto');
+                alternarMenu.setAttribute('aria-expanded', 'false');
+                alternarMenu.setAttribute('aria-label', 'Abrir menu');
+            }
+        });
         formulario.addEventListener('submit', (event) => {
             event.preventDefault();
             if (!formulario.reportValidity()) return;
@@ -115,8 +156,9 @@
             const telefone = '5522988472317';
             const texto = `Olá, me chamo ${nome}. ${mensagem}`;
             const url = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
-            const janela = window.open(url, '_blank', 'noopener,noreferrer');
-            if (!janela) feedback.textContent = 'O navegador bloqueou a nova aba. Permita pop-ups para abrir o WhatsApp.';
+            const janela = window.open(url, '_blank');
+            if (janela) janela.opener = null;
+            else feedback.textContent = 'O navegador bloqueou a nova aba. Permita pop-ups para abrir o WhatsApp.';
         });
         document.getElementById('ano').textContent = new Date().getFullYear();
     </script>
